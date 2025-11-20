@@ -59,7 +59,7 @@ sudo apt remove openssh-server openssh-client
 Dans une console PowerShell **en admin** :
 
 ```
-sc.exe create sshd binPath= "\"C:\Program Files\OpenSSH\sshd.exe\" -D" start= auto DisplayName= "OpenSSH SSH Server"
+sc.exe create sshd binPath= "C:\Program Files\OpenSSH\sshd.exe -D" start= auto DisplayName= "OpenSSH SSH Server"
 Start-Service sshd
 Set-Service sshd -StartupType Automatic
 ```
